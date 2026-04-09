@@ -1,0 +1,19 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Context files that may contain sensitive NAS details
+# (comment out these lines if you want to version-control your NAS context)
+context/volumes/*.txt
+context/mounts/*.txt
+
+# Env / secrets
+.env
+*.key
+*.pem
